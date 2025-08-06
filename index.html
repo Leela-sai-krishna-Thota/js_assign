@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+    let telugu = parseInt(prompt("Enter Telugu Marks:"));
+    let hindi = parseInt(prompt("Enter Hindi Marks:"));
+    let english = parseInt(prompt("Enter English Marks:"));
+    let maths = parseInt(prompt("Enter Maths Marks:"));
+    let social = parseInt(prompt("Enter Social Marks:"));
+    let avg = (telugu + hindi + english + maths + social) / 5;
+    if(avg >= 90) {
+        alert("Grade: A+");
+    } else if(avg >= 80 && avg < 90) {
+        alert("Grade: A");
+    } else if(avg >= 70 && avg < 80) {
+        alert("Grade: B");
+    } else if(avg >= 60 && avg < 70) {
+        alert("Grade: C");
+    } else if(avg>=50 && avg < 60) {
+        alert("Grade: D");
+    } else {
+        alert("Grade: F");
+
+    }
+
+    </script>
+</body>
+</html>
